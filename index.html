@@ -30,7 +30,6 @@ h3{font:600 22px/1.2 "Cormorant Garamond",Georgia,serif;margin:0 0 10px}
 .big{font:600 44px/1.05 "Cormorant Garamond",Georgia,serif;font-variant-numeric:tabular-nums}
 .gold{color:var(--gold)}
 button{font:inherit;font-size:16px;font-weight:600;border:1px solid var(--gold);border-radius:12px;padding:10px 18px;min-height:46px;cursor:pointer;background:var(--gold);color:#fff;transition:transform .15s,background .2s,opacity .2s}
-button:hover{filter:brightness(1.08)}
 button:active{transform:scale(.97)}
 button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
 button.water{background:var(--water);border-color:var(--water);color:#06202c}
@@ -59,7 +58,6 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;gap:4px;overf
 nav::-webkit-scrollbar{display:none}
 .tab{flex:0 0 auto;background:none;color:var(--mut);border:1px solid transparent;min-height:0;padding:8px 14px;font-size:15px;font-weight:500;border-radius:12px}
 .tab.on{color:var(--gold);border-color:var(--line);background:var(--s2)}
-button.tab:hover{filter:none}
 /* calendar */
 .calbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
 #vp{overflow:hidden;touch-action:pan-y;border-radius:14px;user-select:none;-webkit-user-select:none}
@@ -68,7 +66,6 @@ button.tab:hover{filter:none}
 table.cal{width:100%;border-collapse:separate;border-spacing:5px;table-layout:fixed}
 .cal th{font-size:13px;color:var(--mut);font-weight:500;padding:4px 0}
 .cal td{height:70px;vertical-align:top;background:var(--s2);border-radius:12px;padding:7px;cursor:pointer;font-size:17px;transition:background .2s}
-.cal td:hover{background:#fbdcec}
 .cal td.out{opacity:.25}
 .cal td.today{box-shadow:inset 0 0 0 1px var(--gold)}
 .cal td.sel{background:var(--gold);color:#fff}
@@ -156,7 +153,6 @@ main{max-width:1180px;margin:0 auto 20px;padding:12px;background:linear-gradient
  .view>*{break-inside:avoid}.view>.wide{column-span:all}
  #v-period.view,#v-timetable.view,#v-sky.view,#v-calendar.view,#v-finance.view{columns:auto}
  #v-finance.on,#v-calendar.on{display:grid;grid-template-columns:1fr 1fr;column-gap:76px;align-items:start}}
-.card,.card:hover{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;backdrop-filter:none;padding:4px 0 18px;margin:0 0 18px;transform:none}
 .grid{gap:4px 26px}
 h1,h2,h3,.big,.cnt,.clock{font-family:"Cinzel",Georgia,serif}
 h2{font-size:25px;color:var(--burg)}h3{font-size:18px;color:var(--burg);letter-spacing:.3px}
@@ -175,8 +171,7 @@ textarea{background:#fbf3dc repeating-linear-gradient(transparent 0 29px,#c9ac75
 .item{border-bottom:1px dotted var(--line);padding:9px 0}.pill{border-radius:3px;font-size:13px}
 .bar{background:#d8c092;height:9px;border-radius:2px}.bar i{background:linear-gradient(90deg,#6e131d,#c9a24a);border-radius:2px}
 .cal th{color:var(--burg);font-family:"Cinzel",serif}
-.cal td{background:#f6ead0aa;border:1px solid #cdb17b;border-radius:2px;color:var(--ink)}
-.cal td:hover{background:#ead7a8}.cal td.sel{background:#e3c27a;color:var(--ink)}.cal td.today{box-shadow:inset 0 0 0 2px var(--burg)}
+.cal td{background:#f6ead0aa;border:1px solid #cdb17b;border-radius:2px;color:var(--ink)}.cal td.sel{background:#e3c27a;color:var(--ink)}.cal td.today{box-shadow:inset 0 0 0 2px var(--burg)}
 .cal .tag{color:#fff8e6}
 .mo,.stat{background:#efdfb866;border:1px solid var(--line);border-radius:2px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:10px 0}.stat{padding:10px;text-align:center}.stat b{display:block;font:700 21px "Cinzel",serif;color:var(--burg)}.stat span{font-size:14px;color:var(--mut)}
@@ -241,7 +236,6 @@ header h1{color:#f0cc6a;font-size:22px}
 main{background:linear-gradient(135deg,#7a1620,#43080f 50%,#6a111b);box-shadow:0 30px 60px #000c,inset 0 0 0 2px #c9a24a99}
 #page{background:linear-gradient(#141a30f2,#10121ff5);border:1px solid #c9a24a88;box-shadow:inset 14px 0 22px -10px #000c,4px 0 0 #c9a24a,6px 0 0 #3a2c10;padding-bottom:20px}
 @media(min-width:900px){#page::after{background:linear-gradient(90deg,transparent,#0004 40%,#0009 50%,#f0cc6a22 53%,#0003 62%,transparent)}}
-.card,.card:hover{border-bottom-color:#c9a24a55}
 h1,h2,h3{font-family:Cinzel,Georgia,serif}h2,h3{color:#f0cc6a}
 .big,.cnt,.clock,.stat b,#wcount{font-family:Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
 .mut{color:var(--mut);font-size:14px}.pill{font-size:13px}
@@ -251,7 +245,7 @@ h1,h2,h3{font-family:Cinzel,Georgia,serif}h2,h3{color:#f0cc6a}
 input,select,textarea{background:#1f2540;color:var(--ink);border-bottom-color:#8a7238}
 textarea{background:#1f2540;font-size:16px;line-height:1.6}
 .stat,.mo,.badge{background:#1c213899;border-color:#c9a24a55}
-.cal td{background:#1c2138;border-color:#4c4570}.cal td:hover{background:#2b3156}.cal td.sel{background:#7a1620;color:#fff}
+.cal td{background:#1c2138;border-color:#4c4570}.cal td.sel{background:#7a1620;color:#fff}
 .map #vp{background:#eadcb4;color:#2e1a08}.map .cal td{background:none;border-color:#6b451a88;color:#2e1a08}.map .cal th,.map .panel h3{color:#4a0f14}.map .cal td.sel{background:#d9b86a;color:#2e1a08}
 .letter-note{background:#f6edd3;color:#2b1a10;border:1px solid #c9a24a}.letter-note .mut{color:#5d4527}.letter-note h3{color:#7a1620}
 .sheet,.leaf{background:#141a30;color:var(--ink);border-color:#c9a24a}
@@ -272,7 +266,6 @@ body.closed{overflow:hidden}body.closed>:not(#cover):not(script){visibility:hidd
 #cover{position:fixed;inset:0;z-index:100;display:block;background:#140508;perspective:2000px;cursor:pointer;overflow:hidden}
 #cover .flyleaf{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;background:radial-gradient(#2a3154,#0d0f1c);color:#f0cc6a;font:600 20px Cinzel,serif}
 #cover .board{position:absolute;inset:0;width:100%;height:100%;padding:0;margin:0;border:0;border-radius:0;background:#4a0b13;box-shadow:none;transform:none;opacity:1;transform-origin:left center;transform-style:preserve-3d;backface-visibility:hidden;transition:transform 1.45s cubic-bezier(.55,.05,.25,1),filter 1.45s;display:block}
-#cover .board:hover,#cover .board:active{filter:none;transform:none}
 #cover.open{opacity:1;pointer-events:auto}#cover.open .board{transform:rotateY(-112deg);filter:brightness(.45);opacity:1}
 #cover.gone{opacity:0;transition:opacity .5s;pointer-events:none}
 .face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 35%,#9b1e2d,#5a0d17 60%,#2c0509);background-size:cover;background-position:center;color:#f0cc6a;container-type:size}
@@ -306,7 +299,6 @@ img.crest{object-fit:contain;border-radius:8px;width:76px;height:104px;flex:none
 .sprow small{display:block;opacity:.85;font-size:15px;line-height:1.45}
 .sprow .fav{background:none;border:0;font-size:22px;color:#c9a24a;padding:0 4px;min-height:0;box-shadow:none}
 .mem-cam{width:132px;height:132px;border-radius:50%;border:4px solid #c9a24a;background:radial-gradient(#9b1e2d,#5a0d17);color:#f6d77f;font-size:46px;display:flex;align-items:center;justify-content:center;margin:14px auto;box-shadow:0 0 0 8px #c9a24a33,0 12px 30px #0006;cursor:pointer;transition:transform .2s}
-.mem-cam:hover{transform:scale(1.05)}
 .mem-hero{width:100%;max-width:340px;aspect-ratio:3/4;object-fit:cover;border-radius:10px;border:6px solid #f6d77f;box-shadow:0 12px 30px #0008;margin:10px auto;display:block}
 .mem-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
 .mem-cell{text-align:center;font-size:12px;min-width:0}
@@ -321,6 +313,30 @@ img.crest{object-fit:contain;border-radius:8px;width:76px;height:104px;flex:none
 .mem-pop li{margin:4px 0}
 #v-spellbook.view.on{animation:none}
 </style>
+<style>
+.mw-owl-letter{place-items:start center!important;padding-top:14px;box-sizing:border-box;background:#fbf1d6!important;color:#2e1a08!important;border:2px solid #7a4d1e!important;opacity:1}
+.mw-owl-letter:after{top:auto!important;bottom:9px!important;left:calc(50% - 10px)!important}
+.cr-room .row.between{flex-wrap:wrap;gap:8px}
+</style>
+<style>
+.mw-hero-content>div:first-child{background:linear-gradient(90deg,#120a0eee,#120a0ec0 70%,#120a0e00);padding:14px 18px;border-radius:14px;max-width:min(100%,640px)}
+.mw-hero h2{color:#fff6dc!important;text-shadow:0 2px 10px #000!important}
+.mw-hero p{color:#fff0d6!important;text-shadow:0 1px 6px #000}
+.mw-hero-foot{background:#120a0ed9;padding:10px 14px;border-radius:12px;align-self:flex-start}
+.mw-hero .mw-eyebrow{color:#f5d990!important;text-shadow:0 1px 4px #000}
+.mw-room-locked{opacity:1!important;filter:none!important}
+.mw-room-card h4,.mw-room-card p{color:#f8ecd2!important;text-shadow:0 1px 4px #000}
+#jarStage svg{width:270px!important;height:auto!important}
+.mw-hint{font-size:14px;line-height:1.5;color:#e9d9b4;margin:4px 0 14px;padding:10px 14px;border:1px dashed #b18a56;border-radius:12px;background:#120a0e99}
+.mw-hint p{margin:3px 0}
+</style>
+<style>
+/* v11: fixes */
+.mw-hero-foot{display:none!important}
+#jarStage{height:auto!important;min-height:0!important;overflow:visible!important;margin-bottom:16px!important}
+#jarStage svg{width:230px!important;height:auto!important}
+</style>
+<script>(function(){function clean(){for(const sh of document.styleSheets){let rules;try{rules=sh.cssRules}catch(e){continue}for(let i=rules.length-1;i>=0;i--){const r=rules[i];if(r.selectorText&&r.selectorText.includes(':hover')){try{sh.deleteRule(i)}catch(e){}}}}}clean();new MutationObserver(clean).observe(document.head,{childList:true,subtree:true});})();</script>
 </head>
 <body class="closed">
 <style>body.closed>:not(#cover):not(script){visibility:hidden}#cover{position:fixed;inset:0;z-index:100;background:#4a0b13}</style>
@@ -334,7 +350,6 @@ img.crest{object-fit:contain;border-radius:8px;width:76px;height:104px;flex:none
 
 <main><div id="page"><div id="crumb"></div>
   <section class="view" id="v-home"></section>
-  <section class="view" id="v-sky"></section>
   <section class="view" id="v-calendar"></section>
   <section class="view" id="v-daily"></section>
   <section class="view" id="v-tasks"></section>
@@ -349,15 +364,15 @@ img.crest{object-fit:contain;border-radius:8px;width:76px;height:104px;flex:none
 
 <nav id="nav">
   <button class="tab" data-nav="home">🏠 Home</button>
-  <button class="tab" data-nav="sky">🏮 Lantern Run</button>
   <button class="tab" data-nav="calendar">📅 Calendar</button>
-  <button class="tab" data-nav="daily">☀️ Daily</button>
-  <button class="tab" data-nav="tasks">✅ Tasks</button>
-  <button class="tab" data-nav="study">📚 Study</button>
+  <button class="tab" data-nav="finance">💰 Gringotts</button>
   <button class="tab" data-nav="timetable">🗓️ Timetable</button>
   <button class="tab" data-nav="water">💧 Water</button>
   <button class="tab" data-nav="period">🩸 Bloody Mary</button>
-  <button class="tab" data-nav="finance">💰 Finance</button>
+  <button class="tab" data-nav="memento">📸 Memento</button>
+  <button class="tab" data-nav="daily">☀️ Daily</button>
+  <button class="tab" data-nav="tasks">✅ Tasks</button>
+  <button class="tab" data-nav="study">📚 Study</button>
   <button class="tab" data-nav="timer">⏳ Timer</button>
   <button class="tab" data-nav="settings">⚙️ Settings</button>
 </nav>
@@ -404,7 +419,7 @@ let S=load();
 if(!S.zeroed){for(const m in S.plans){const q=S.plans[m];if(!q.split&&q.income===20000&&q.save===10000&&q.spend===10000)delete S.plans[m]}S.zeroed=true}
 for(const m in S.plans){const q=S.plans[m];if(!q.income&&!q.save&&!q.spend)delete S.plans[m]}
 if(!inYear(S.sel))S.sel='2027-01-01';
-let view=S.view||'home', calMonth=S.cm??(todayKey()<'2027'?-1:todayKey()<'2028'?new Date().getMonth():0), filter='all', suppressClick=false;
+let view=S.view||'home', calMonth=Math.max(0,Math.min(10,S.cm??(todayKey()<'2027'?0:todayKey()<'2028'?new Date().getMonth():0))), filter='all', suppressClick=false;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));return true}catch(e){toast('Browser storage is full. Export a backup and remove some photos.');return false}};
 
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('show'),2200)}
@@ -415,7 +430,7 @@ function show(v){
   view=v;S.view=v;save();
   $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
   $$('.tab').forEach(b=>b.classList.toggle('on',b.dataset.nav===v));
-  renderView();window.scrollTo({top:0,behavior:'smooth'});
+  renderView();window.scrollTo(0,0);
 }
 function renderView(){
   const r={home:renderHome,calendar:renderCal,daily:renderDaily,tasks:renderTasks,study:renderStudy,timetable:renderTT,water:renderWater,period:renderPeriod,finance:renderFinance,timer:renderTimer,settings:renderSettings,sky:renderSky};
@@ -458,7 +473,7 @@ function renderCal(){
   <div class="card">
     <div class="calbar">
       <button class="ghost" data-act="slide" data-n="-1" aria-label="Previous month">‹</button>
-      <select data-chg="jump" aria-label="Choose month"><option value="-1" ${calMonth<0?'selected':''}>December 2026</option>${MONTHS.map((m,i)=>`<option value="${i}" ${i===calMonth?'selected':''}>${m} 2027</option>`).join('')}</select>
+      <select data-chg="jump" aria-label="Choose month">${MONTHS.slice(0,11).map((m,i)=>`<option value="${i}" ${i===calMonth?'selected':''}>${m} 2027</option>`).join('')}</select>
       <button class="ghost" data-act="slide" data-n="1" aria-label="Next month">›</button>
     </div>
     <p class="mut" style="margin:0 0 12px">Tap a date to write on it. Swipe to turn the page.</p>
@@ -479,7 +494,7 @@ function renderCal(){
   drawTrack();renderDay();renderExams();
 }
 function panel(m){
-  if(m<-1||m>11)return '<div class="panel"></div>';
+  if(m<0||m>10)return '<div class="panel"></div>';
   const start=new Date(YEAR,m,1).getDay(),t=todayKey();
   let h=`<div class="panel"><h3 class="center">${['❄️','💝','🌸','🌷','☀️','🥭','🌧️','🌈','🍂','🪔','🍁','🎄'][(m+12)%12]} ${m<0?'December 2026':MONTHS[m]+' 2027'}</h3><table class="cal"><thead><tr>${['S','M','T','W','T','F','S'].map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>`;
   let d=1-start;
@@ -492,7 +507,7 @@ function panel(m){
 function drawTrack(){const tr=$('#track');if(!tr)return;tr.style.transition='none';tr.style.transform='translateX(-33.3333%)';tr.innerHTML=panel(calMonth-1)+panel(calMonth)+panel(calMonth+1)}
 function snap(){const tr=$('#track');if(tr){tr.style.transition='transform .3s ease';tr.style.transform='translateX(-33.3333%)'}}
 function slide(n){
-  if(calMonth+n<-1||calMonth+n>11){toast(n<0?'This is the first month.':'This is December, the last month.');snap();return}
+  if(calMonth+n<-1||calMonth+n>10){toast(n<0?'This is the first month.':'November is the last month shown.');snap();return}
   const tr=$('#track');tr.style.transition='transform .4s cubic-bezier(.2,.8,.2,1)';tr.style.transform=`translateX(${n>0?'-66.6667%':'0%'})`;
   setTimeout(()=>{calMonth+=n;S.cm=calMonth;save();drawTrack();const j=$('select[data-chg=jump]');if(j)j.value=calMonth},410);
 }
@@ -636,7 +651,7 @@ function renderPeriod(){
     <div class="row"><input type="date" id="pDate" value="${t}" max="${t}"><button data-act="periodLog">Log this date</button></div>
     <div class="row" style="margin-top:8px"><button class="ghost" data-act="periodQuick" data-n="0">Today</button><button class="ghost" data-act="periodQuick" data-n="-1">Yesterday</button><button class="ghost" data-act="periodQuick" data-n="-2">2 days ago</button></div>
     <div class="row" style="margin-top:12px"><label class="mut">Cycle length (days)</label><input type="number" min="15" max="60" value="${S.cycle}" data-chg="cycle" style="max-width:110px"></div></div>
-  <div class="card"><h3>🗓️ Month by month, ${YEAR}</h3><div class="months">${MONTHS.map((m,i)=>{const p=`${YEAR}-${pad(i+1)}`,a=log.filter(d=>d.startsWith(p)),e=due.filter(d=>d.startsWith(p));
+  <div class="card"><h3>🗓️ Month by month, ${YEAR}</h3><div class="months">${MONTHS.slice(0,11).map((m,i)=>{const p=`${YEAR}-${pad(i+1)}`,a=log.filter(d=>d.startsWith(p)),e=due.filter(d=>d.startsWith(p));
     return `<div class="mo"><b>${m}</b>${a.map(d=>`<div>🩸 Started ${day(d)}</div>`).join('')}${e.map(d=>`<div class="mut">🌸 Expected ${day(d)}</div>`).join('')}${a.length||e.length?'':'<div class="mut">Nothing yet</div>'}</div>`}).join('')}</div></div>
   <div class="card"><h3>Logged start dates</h3>${log.reverse().map(p=>`<div class="item"><span class="txt">${fmt(p)}</span><button class="danger" data-act="delPeriod" data-d="${p}">Remove</button></div>`).join('')||'<p class="mut">Nothing logged yet.</p>'}</div>`;
 }
@@ -648,7 +663,7 @@ function renderFinance(){
   const exp=S.expenses.filter(e=>e.date.startsWith(ym)).sort((a,b)=>b.date.localeCompare(a.date));
   $('#v-finance').innerHTML=`
   <div class="card"><div class="row between"><h2 style="margin:0">Finance</h2>
-    <select data-chg="fMonth">${MONTHS.map((m,i)=>`<option value="${YEAR}-${pad(i+1)}" ${YEAR+'-'+pad(i+1)===ym?'selected':''}>${m}</option>`).join('')}</select></div>
+    <select data-chg="fMonth">${MONTHS.slice(0,11).map((m,i)=>`<option value="${YEAR}-${pad(i+1)}" ${YEAR+'-'+pad(i+1)===ym?'selected':''}>${m}</option>`).join('')}</select></div>
     <div class="row" style="margin-top:14px">
       <div><div class="mut">Monthly income</div><input type="number" min="0" value="${p.income}" data-chg="plan" data-f="income" style="max-width:170px"></div>
       <div><div class="mut">To savings jar</div><input type="number" min="0" value="${p.save}" data-chg="plan" data-f="save" style="max-width:170px"></div>
@@ -1099,11 +1114,11 @@ const BOOK=[['Main book',[['home','Home'],['calendar',"Marauder's Map"],['mement
 ['Academic centre',[['study','Study'],['academic','Records & O.W.L.s'],['timetable','Timetable'],['turner','Time-Turner']]],
 ['Magical trackers',[['water','Water Potion'],['selfcare','Potion Brewing'],['sleep','Astronomy Tower'],['herbology','Herbology'],['exercise','Quidditch Pitch'],['mood','Mood'],['reading','Reading'],['screen','Screen Time'],['gratitude','Gratitude'],['period','Bloody Mary']]],
 ['Personal life',[['finance','Gringotts'],['pensieve','Pensieve'],['owl','Owl Post'],['journal','Great Hall'],['wishlist','Hogsmeade'],['forest','Forbidden Forest'],['spellbook','Spellbook'],['honeydukes','Honeydukes']]],
-['Tools',[['points','House Cup'],['cabinet','Achievements'],['idcard','Hogwarts ID'],['reflect','Reflection'],['yearbook','Yearbook 2027'],['sky','Lantern Run'],['timer','Timer'],['settings','Settings']]]];
+['Tools',[['points','House Cup'],['cabinet','Achievements'],['idcard','Hogwarts ID'],['reflect','Reflection'],['yearbook','Yearbook 2027'],['timer','Timer'],['settings','Settings']]]];
 const ALL=BOOK.flatMap(([g,l],i)=>l.map(([k,n])=>({k,n,g,i}))), meta=k=>ALL.find(x=>x.k===k)||ALL[0];
 const CH={}, PAGE={};
 ALL.forEach(x=>{if(!$('#v-'+x.k))$('main #page').insertAdjacentHTML('beforeend',`<section class="view" id="v-${x.k}"></section>`)});
-$('#nav').innerHTML=[['home','🏠 Home'],['sky','🏮 Lantern Run'],['calendar','📅 Calendar'],['memento','📸 Memento'],['daily','☀️ Daily'],['tasks','✅ Tasks'],['study','📚 Study'],['timetable','🗓️ Timetable'],['water','💧 Water'],['period','🩸 Bloody Mary'],['finance','💰 Finance'],['timer','⏳ Timer'],['settings','⚙️ Settings']].map(([k,n])=>`<button class="tab" data-nav="${k}">${n}</button>`).join('');
+$('#nav').innerHTML=[['home','🏠 Home'],['calendar','📅 Calendar'],['finance','💰 Gringotts'],['timetable','🗓️ Timetable'],['water','💧 Water'],['period','🩸 Bloody Mary'],['memento','📸 Memento'],['daily','☀️ Daily'],['tasks','✅ Tasks'],['study','📚 Study'],['timer','⏳ Timer'],['settings','⚙️ Settings']].map(([k,n])=>`<button class="tab" data-nav="${k}">${n}</button>`).join('');
 $('header').innerHTML=`<div><h1>Addy's Planner 2027</h1><span class="mut" id="hello"></span></div><div class="row"><button data-act="search" aria-label="Search">Search</button><button data-act="quick" aria-label="Quick add">＋ Add</button></div>`;
 
 let trail=[];const baseShow=show;
@@ -1268,9 +1283,9 @@ PAGE.idcard=el=>{const i=S.id||{};el.innerHTML=head('Hogwarts ID','Your student 
  <div class="card"><div class="row"><label class="mut">Name<br><input type="text" id="iN" value="${esc(i.name||'')}"></label><label class="mut">Year<br><input type="text" id="iY" value="${esc(i.year||'')}"></label><label class="mut">Student number<br><input type="text" id="iS" value="${esc(i.no||'')}"></label><button data-act="saveId">Save card</button></div><p><button class="ghost" data-act="letter">Read your acceptance letter again</button></p></div>`};
 function summary(p){const inP=d=>d&&d.startsWith(p),l=S.ledger.filter(e=>inP(e.d)&&e.h==='g'),spent=S.expenses.filter(e=>inP(e.date)).reduce((a,e)=>a+e.amount,0),saved=Object.entries(S.plans).filter(([m,q])=>q.split&&inP(m)).reduce((a,[m,q])=>a+q.save,0),n=c=>l.filter(e=>e.cat===c).length;
  return [[l.reduce((a,e)=>a+e.pts,0),'house points'],[n('task'),'tasks'],[n('topic'),'topics'],[(sum(rows('hours').filter(r=>inP(r.d)),'min')/60).toFixed(1),'study hours'],[n('habit'),'habit ticks'],[n('water'),'glasses'],[rows('pensieve').filter(r=>inP(r.d)).length,'memories'],[money(saved),'saved'],[money(spent),'spent']]}
-PAGE.reflect=el=>{const m=S.rm||(todayKey()>='2027'?todayKey().slice(0,7):'2027-01');el.innerHTML=head('Monthly Reflection','Look back before you turn the page.',`<select data-chg="rm" aria-label="Month">${['2026-12',...MONTHS.map((_,i)=>'2027-'+pad(i+1))].map(x=>`<option value="${x}" ${x===m?'selected':''}>${new Date(x+'-01T00:00').toLocaleString('en',{month:'long',year:'numeric'})}</option>`).join('')}</select>`+stat(summary(m)))+
+PAGE.reflect=el=>{const m=S.rm||(todayKey()>='2027'?todayKey().slice(0,7):'2027-01');el.innerHTML=head('Monthly Reflection','Look back before you turn the page.',`<select data-chg="rm" aria-label="Month">${['2026-12',...MONTHS.slice(0,11).map((_,i)=>'2027-'+pad(i+1))].map(x=>`<option value="${x}" ${x===m?'selected':''}>${new Date(x+'-01T00:00').toLocaleString('en',{month:'long',year:'numeric'})}</option>`).join('')}</select>`+stat(summary(m)))+
  `<div class="card">${[['win','What went well?'],['hard','What was hard?'],['next','What will I change next month?']].map(([k,q])=>`<h3>${q}</h3><textarea data-chg="refl" data-m="${m}" data-k="${k}">${esc(S.reflect[m]?.[k]||'')}</textarea>`).join('')}</div>`};
-PAGE.yearbook=el=>{const mem=rows('pensieve').filter(r=>inYear(r.d));el.innerHTML=head('Yearbook 2027','Written automatically from everything you record.',stat(summary('2027')))+`<div class="card"><h3>Month by month</h3>${MONTHS.map((n,i)=>{const s=summary('2027-'+pad(i+1));return `<div class="item"><b class="txt">${n}</b><span class="mut">${s[0][0]} pts · ${s[1][0]} tasks · ${s[3][0]} h · ${s[7][0]} saved</span></div>`}).join('')}</div><div class="card"><h3>Badges</h3><p>${badges().filter(b=>b[2]).map(b=>b[0]).join(', ')||'None yet'}</p><h3>Memories</h3>${mem.map(r=>`<p><b>${esc(r.name)}</b> <span class="mut">${fmt(r.d)}</span></p>${r.photo?.startsWith('data:image/')?`<img class="photo" src="${esc(r.photo)}" alt="">`:''}`).join('')||'<p class="mut">Add memories in the Pensieve.</p>'}</div>`};
+PAGE.yearbook=el=>{const mem=rows('pensieve').filter(r=>inYear(r.d));el.innerHTML=head('Yearbook 2027','Written automatically from everything you record.',stat(summary('2027')))+`<div class="card"><h3>Month by month</h3>${MONTHS.slice(0,11).map((n,i)=>{const s=summary('2027-'+pad(i+1));return `<div class="item"><b class="txt">${n}</b><span class="mut">${s[0][0]} pts · ${s[1][0]} tasks · ${s[3][0]} h · ${s[7][0]} saved</span></div>`}).join('')}</div><div class="card"><h3>Badges</h3><p>${badges().filter(b=>b[2]).map(b=>b[0]).join(', ')||'None yet'}</p><h3>Memories</h3>${mem.map(r=>`<p><b>${esc(r.name)}</b> <span class="mut">${fmt(r.d)}</span></p>${r.photo?.startsWith('data:image/')?`<img class="photo" src="${esc(r.photo)}" alt="">`:''}`).join('')||'<p class="mut">Add memories in the Pensieve.</p>'}</div>`};
 function letter(){over(`<div class="center">${crest('g')}<h2>Your Acceptance Letter</h2></div><p class="hand">Dear student, we are pleased to open a place for you in Gryffindor. This diary is yours: fill its pages with your studies, your memories and your small victories. Term has begun.</p><label class="mut">Sign your name<br><input type="text" id="lN" value="${esc(S.id?.name||'')}" style="width:100%"></label><div class="center" style="margin-top:12px"><button data-act="accept" style="border-radius:50%;width:84px;height:84px;font:700 30px Cinzel,serif" aria-label="Press the wax seal to accept">G</button><p class="mut">Press the seal to accept</p></div>`)}
 Object.assign(A,{
  letter(){letter()},
@@ -1319,7 +1334,7 @@ Object.assign(A,{
  evDone(t){const e=S.events.find(x=>x.id===t.dataset.id);e.done=!e.done;redraw()},
  mapMode(t){S.map=!!t.dataset.m;save();renderCal()},
  jumpDay(t){const d=t.dataset.d;if(!inCal(d))return toast('That date is outside this planner');closeOver();S.sel=d;calMonth=d<'2027'?-1:+d.slice(5,7)-1;S.cm=calMonth;save();renderCal();openPop()},
- yearView(){over(`<h2>2027 at a glance</h2><div class="year">${MONTHS.map((n,m)=>{const s=new Date(2027,m,1).getDay(),len=new Date(2027,m+1,0).getDate();return `<div class="mo"><b>${n}</b><div class="d">${'<span></span>'.repeat(s)}${[...Array(len)].map((_,i)=>{const k=`2027-${pad(m+1)}-${pad(i+1)}`;return `<button data-act="jumpDay" data-d="${k}" class="${evsOn(k).length?'ev':''}" aria-label="${fmt(k)}">${i+1}</button>`}).join('')}</div></div>`}).join('')}</div>`)}});
+ yearView(){over(`<h2>2027 at a glance</h2><div class="year">${MONTHS.slice(0,11).map((n,m)=>{const s=new Date(2027,m,1).getDay(),len=new Date(2027,m+1,0).getDate();return `<div class="mo"><b>${n}</b><div class="d">${'<span></span>'.repeat(s)}${[...Array(len)].map((_,i)=>{const k=`2027-${pad(m+1)}-${pad(i+1)}`;return `<button data-act="jumpDay" data-d="${k}" class="${evsOn(k).length?'ev':''}" aria-label="${fmt(k)}">${i+1}</button>`}).join('')}</div></div>`}).join('')}</div>`)}});
 C.popNote=t=>{S.notes[t.dataset.d]=t.value;save()};
 /* ===== Gringotts ledger (same S.plans / S.expenses / jarOpening maths) ===== */
 const cats=()=>[...CATS,...S.cats];
@@ -1353,12 +1368,12 @@ renderFinance=function(){
  const days=new Date(2027,i+1,0).getDate(),min=ym+'-01',max=ym+'-'+pad(days),def=todayKey().startsWith(ym)?todayKey():S.sel.startsWith(ym)?S.sel:min;
  const inp=(f,l)=>`<label class="mut">${l}<br><input type="number" min="0" value="${p[f]||''}" placeholder="0" data-chg="plan" data-f="${f}" style="max-width:150px"></label>`;
  $('#v-finance').innerHTML=`
- <div class="card wide" style="grid-column:1/-1"><div class="row between"><h2 style="margin:0">Gringotts Ledger</h2><select data-chg="fMonth" aria-label="Month">${MONTHS.map((m,j)=>`<option value="2027-${pad(j+1)}" ${j===i?'selected':''}>${m}</option>`).join('')}</select></div>
+ <div class="card wide" style="grid-column:1/-1"><div class="row between"><h2 style="margin:0">Gringotts Ledger</h2><select data-chg="fMonth" aria-label="Month">${MONTHS.slice(0,11).map((m,j)=>`<option value="2027-${pad(j+1)}" ${j===i?'selected':''}>${m}</option>`).join('')}</select></div>
   <div class="row" style="margin-top:10px">${inp('income','Monthly income ₹')}${inp('save','To savings jar ₹')}${inp('spend','To wallet ₹')}<button data-act="split">${p.split?'Send the letter again':'Split this month'}</button></div>
   <p class="mut">${p.split?'Deposited. Sending the letter again replays it and adds nothing.':'Split moves savings to the jar and spending to the wallet.'}</p>
   ${stat([[money(p.income),'income'],[money(p.save),`savings · ${pc(p.save)}%`],[money(p.spend),`spending · ${pc(p.spend)}%`],[money(un),`unallocated · ${pc(un)}%`]])}
   <div style="display:flex;height:14px;border:1px solid var(--line)" role="img" aria-label="Income breakdown"><i style="width:${pc(p.save)}%;background:var(--save)"></i><i style="width:${pc(p.spend)}%;background:var(--burg)"></i></div></div>
- <div class="card center"><h3>Savings jar</h3><p class="mut">Locked savings. Spending never comes out of here.</p><div class="stage" id="jarStage">${jarSvg(total,cap)}</div><div class="cnt gold" id="jarNum">${money(total)}</div><div>${[+S.jarOpening?money(+S.jarOpening)+' opening':'',...Object.keys(S.plans).sort().filter(m=>S.plans[m].split&&S.plans[m].save).map(m=>money(S.plans[m].save)+' '+MONTHS[+m.slice(5)-1])].filter(Boolean).join(' + ')||'Nothing deposited yet'}</div><div class="mut">A full jar holds ${money(cap)}</div>
+ <div class="card center"><h3>Savings jar</h3><p class="mut">Locked savings. Spending never comes out of here.</p><div class="stage" id="jarStage">${jarSvg(total,cap)}</div><div class="cnt gold" id="jarNum">${money(total)}</div>
   ${stat([[money(+S.jarOpening||0),'opening balance'],[money(p.split?p.save:0),'deposited this month'],[money(yearSaved()),'saved in 2027']])}
   <div class="row" style="justify-content:center"><label class="mut">Opening from 2026<br><input type="number" min="0" value="${S.jarOpening||''}" placeholder="0" data-chg="jarOpen"></label><label class="mut">Jar goal<br><input type="number" min="0" value="${S.fin.jarGoal||''}" placeholder="automatic" data-chg="fin" data-f="jarGoal"></label></div>
   <details style="text-align:left"><summary>Monthly savings history</summary>${Object.keys(S.plans).sort().filter(m=>S.plans[m].split&&S.plans[m].save).map(m=>`<div class="item"><span class="txt">${MONTHS[+m.slice(5)-1]} ${m.slice(0,4)}</span><b>${money(S.plans[m].save)}</b><button class="danger" data-act="unsplit" data-m="${m}">Undo</button></div>`).join('')||'<p class="mut">No deposits yet.</p>'}</details></div>
@@ -1368,15 +1383,12 @@ renderFinance=function(){
   <div class="row" style="margin-top:8px"><input type="date" id="xDay" value="${def}" min="${min}" max="${max}" aria-label="Date"><select id="xCat" aria-label="Category">${cats().map(c=>`<option>${esc(c)}</option>`).join('')}</select></div>
   <div class="row" style="margin-top:8px"><input type="text" id="xMemo" placeholder="Notes"><button class="rose" data-act="spend">Spend</button></div>
   <div class="row" style="margin-top:8px"><input type="text" id="newCat" placeholder="New category"><button class="ghost" data-act="addCat">Add category</button></div></div>
- <div class="card"><h3>Transaction ledger</h3><div class="row"><input type="text" id="finQ" placeholder="Search" value="${esc(finQ)}"><select data-chg="finCat" aria-label="Filter by category"><option value="">All categories</option>${[...cats(),'Spending'].map(c=>`<option ${c===finCat?'selected':''}>${esc(c)}</option>`).join('')}</select></div><div id="ledger">${ledgerRows()}</div></div>
  <div class="card"><h3>Where it went</h3>${by.map(([c,v])=>`<div>${esc(c)} <b style="float:right">${money(v)}</b><div class="bar"><i style="width:${v/st*100}%"></i></div></div>`).join('')||'<p class="mut">No spending this month.</p>'}
   ${warn.map(x=>`<p style="color:var(--red)"><b>⚠ ${x}</b></p>`).join('')}${ins.map(x=>`<p>❧ ${esc(x)}</p>`).join('')}</div>
- <div class="card"><h3>Goals and emergency fund</h3><label class="mut">Savings goal for ${MONTHS[i]}<br><input type="number" min="0" value="${goal||''}" data-chg="monthGoal"></label>${goal?`<div class="bar"><i style="width:${Math.min((p.split?p.save:0)/goal*100,100)}%"></i></div><p class="mut">${money(p.split?p.save:0)} of ${money(goal)}${p.split&&p.save>=goal?' · goal met ✓':''}</p>`:''}
-  <div class="row"><label class="mut">Emergency target<br><input type="number" min="0" value="${S.fin.emTarget||''}" data-chg="fin" data-f="emTarget"></label><label class="mut">Set aside so far<br><input type="number" min="0" value="${S.fin.emSaved||''}" data-chg="fin" data-f="emSaved"></label></div>${S.fin.emTarget?`<div class="bar"><i style="width:${Math.min(S.fin.emSaved/S.fin.emTarget*100,100)}%"></i></div>`:''}<p class="mut">The emergency fund is tracked separately and is not counted in the jar.</p></div>
  <div class="card"><h3>Financial calendar</h3><table class="cal"><tbody>${(()=>{let h='<tr>',c=new Date(2027,i,1).getDay();h+='<td class="out"></td>'.repeat(c);for(let d=1;d<=days;d++,c++){if(c&&c%7===0)h+='</tr><tr>';const s=exp.filter(e=>+e.date.slice(8)===d).reduce((a,e)=>a+e.amount,0);h+=`<td style="height:44px;cursor:default"><span class="num">${d}</span>${s?`<span style="font:10px Inter;color:var(--burg)">₹${s>999?(s/1000).toFixed(1)+'k':s}</span>`:''}</td>`}return h+'</tr>'})()}</tbody></table></div>
- <div class="card"><h3>Month against month</h3><p class="mut">Spent</p>${bars(MONTHS.map((m,j)=>[m[0],spentIn(`2027-${pad(j+1)}`)]))}<p class="mut">Saved</p>${bars(MONTHS.map((m,j)=>{const q=plan(`2027-${pad(j+1)}`);return [m[0],q.split?q.save:0]}))}
+ <div class="card"><h3>Month against month</h3><p class="mut">Spent</p>${bars(MONTHS.slice(0,11).map((m,j)=>[m[0],spentIn(`2027-${pad(j+1)}`)]))}<p class="mut">Saved</p>${bars(MONTHS.slice(0,11).map((m,j)=>{const q=plan(`2027-${pad(j+1)}`);return [m[0],q.split?q.save:0]}))}
   ${stat([[money(MONTHS.reduce((a,m,j)=>{const q=plan(`2027-${pad(j+1)}`);return a+(q.split?q.income:0)},0)),'income 2027'],[money(yearSaved()),'saved 2027'],[money(S.expenses.filter(e=>inYear(e.date)).reduce((a,e)=>a+e.amount,0)),'spent 2027']])}<p class="mut">${badges().filter(b=>/Deposit|Vault/.test(b[0])&&b[2]).map(b=>'🏅 '+b[0]).join(' ')||'Your first deposit earns a badge.'}</p></div>`;
- $('#finQ').oninput=e=>{finQ=e.target.value;$('#ledger').innerHTML=ledgerRows()};
+ 
 };
 /* the letter */
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1656,5 +1668,409 @@ showCover();
 setTimeout(memStart,400);
 if('serviceWorker' in navigator&&location.protocol.startsWith('http')&&document.querySelector('link[rel=manifest]'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
+
+<style id="addys-magical-world-theme">
+:root{
+ --bg:#171014;--s1:#2a1b20;--s2:#38232a;--line:#76513f;--ink:#f5e9d4;--mut:#c3ad98;
+ --gold:#d6b16d;--water:#75b9c8;--save:#9fbd86;--rose:#c47b83;--red:#dc7777;--r:18px;
+}
+html{background:#171014}
+body{background:radial-gradient(ellipse at 50% -15%,#6c3941 0,transparent 48%),linear-gradient(180deg,#21161b,#130e12 72%);color:var(--ink)}
+header{max-width:1180px;margin:auto;padding:22px 22px 12px}
+h1{color:#f3dfbd;font-family:Cinzel,Georgia,serif;letter-spacing:.06em;font-size:clamp(23px,3vw,34px)}
+header .mut{color:#c7ad91}
+main{max-width:1180px;padding:12px 22px}
+h2,h3{font-family:"Cormorant Garamond",Georgia,serif;color:#f5dfb7}
+.card{background:linear-gradient(145deg,#35232a,#24181e);border:1px solid #76523e;box-shadow:0 9px 28px #0003;color:#f2e4d0}
+.mut{color:#c8b49f}
+input,select,textarea{background:#20171b;color:#f7ead5;border-color:#785b48}
+button{background:linear-gradient(135deg,#9a623c,#c49a59);border-color:#d3b477;color:#20140f}
+button.ghost{background:#302027;color:#e8d7be;border-color:#806247}
+button.water{background:#355b66;color:#effbff;border-color:#78aebb}
+button.save{background:#496548;color:#f3f4e7;border-color:#91a77d}
+button.rose{background:#713b48;color:#fff0e5;border-color:#bd8790}
+nav{background:rgba(26,17,21,.96);border-top:1px solid #806044;box-shadow:0 -8px 30px #0005}
+.tab{color:#c5ad91}
+.tab.on{color:#f3d59b;background:#54303a;border-color:#a27a4b}
+.pill{color:#e5cda8;border-color:#7b5a45}
+.bar{background:#4b3435}.bar i{background:linear-gradient(90deg,#a76c3c,#edcf8b)}
+.cal td{background:#38252a;color:#f3e6d1}.cal td.sel{background:#9b6543}
+#v-home{padding-bottom:22px}
+.mw-page{color:#f5e8d2}
+.mw-hero{position:relative;overflow:hidden;min-height:440px;border:1px solid #b18a56;border-radius:24px;background:linear-gradient(180deg,#192238 0%,#45313c 45%,#25171b 100%);box-shadow:0 25px 65px #0008;margin:0 0 22px}
+.mw-hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 18% 15%,#f2c37a66,transparent 22%),radial-gradient(ellipse at 82% 12%,#8b9fc455,transparent 25%),linear-gradient(0deg,#1c1117 0%,transparent 52%);pointer-events:none}
+.mw-hero-art{position:absolute;inset:0;width:100%;height:100%;opacity:.98}
+.mw-hero-content{position:relative;z-index:2;padding:clamp(20px,4vw,42px);min-height:440px;display:flex;flex-direction:column;justify-content:space-between}
+.mw-eyebrow{font:600 10px Cinzel,serif;letter-spacing:.24em;text-transform:uppercase;color:#e4c68c}
+.mw-hero h2{font:700 clamp(30px,5vw,54px)/1.02 Cinzel,Georgia,serif;color:#f7e8c8;text-shadow:0 4px 18px #000b;margin:9px 0}
+.mw-hero p{color:#f0dec3;max-width:500px;margin:0}
+.mw-clock{font:600 clamp(30px,5vw,48px)/1 Cinzel,Georgia,serif;color:#f7dca3;text-shadow:0 3px 14px #0009}
+.mw-hero-foot{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap}
+.mw-flame{transform-origin:50% 100%;animation:mwFlame 1.1s ease-in-out infinite alternate}
+@keyframes mwFlame{from{transform:scaleY(.88) skewX(-2deg);filter:brightness(.9)}to{transform:scaleY(1.12) skewX(2deg);filter:brightness(1.25)}}
+.mw-candle-float{animation:mwBob 4s ease-in-out infinite}
+@keyframes mwBob{50%{transform:translateY(-12px)}}
+.mw-stars{animation:mwTwinkle 3s ease-in-out infinite alternate}
+@keyframes mwTwinkle{from{opacity:.25}to{opacity:1}}
+.mw-section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:24px 2px 12px}
+.mw-section-head h3{font:700 22px Cinzel,Georgia,serif;margin:0;color:#efd39b}
+.mw-section-head small{color:#bfa98f}
+.mw-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 18px}
+.mw-stat{border:1px solid #866344;background:linear-gradient(145deg,#412932,#261a20);border-radius:15px;padding:14px;box-shadow:inset 0 1px #ffffff12}
+.mw-stat strong{display:block;font:700 26px Cinzel,serif;color:#f2d28f}
+.mw-stat span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#c9b399}
+.mw-world-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mw-world-card{position:relative;overflow:hidden;min-height:154px;text-align:left;border:1px solid #96704b;border-radius:17px;padding:17px;background:linear-gradient(145deg,#58313b,#2b1d24);color:#f7e8d0;box-shadow:0 9px 24px #0004;transition:transform .22s,box-shadow .22s;cursor:pointer}
+.mw-world-card:after{content:"";position:absolute;width:120px;height:120px;right:-36px;bottom:-48px;border-radius:50%;background:radial-gradient(circle,#d5ae6950,transparent 70%)}
+.mw-world-icon{display:block;font-size:32px;margin-bottom:13px;filter:drop-shadow(0 4px 6px #0006)}
+.mw-world-card b{display:block;font:600 14px Cinzel,serif;color:#f4d79e;margin-bottom:5px}
+.mw-world-card span:last-child{display:block;font-size:12px;line-height:1.4;color:#d5c1a7}
+.mw-paper{background:linear-gradient(135deg,#f1e2c4,#d9c39b);color:#39281f;border:1px solid #b48b51;border-radius:15px;padding:18px;box-shadow:inset 0 0 25px #9a71301c}
+.mw-paper h3{color:#5a2b32;font:700 23px Cinzel,Georgia,serif}
+.mw-paper h4{color:#6a3438;font:700 15px Cinzel,Georgia,serif}
+.mw-paper p,.mw-paper li{color:#49372b}
+.mw-paper button{background:#713640;color:#fff0d9;border-color:#b58c54}
+.mw-cols{columns:2;column-gap:22px;border-top:3px double #8b6842;border-bottom:3px double #8b6842;padding:12px 0}
+.mw-cols article{break-inside:avoid;margin:0 0 14px}
+.mw-room-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mw-room-card{border:1px solid #96744f;border-radius:15px;overflow:hidden;background:linear-gradient(145deg,#3d2930,#21191f)}
+.mw-room-art{height:115px;display:grid;place-items:center;font-size:46px;background:radial-gradient(ellipse at 50% 10%,#dfbc7855,transparent 65%),linear-gradient(135deg,#29374a,#51313a)}
+.mw-room-body{padding:12px}
+.mw-room-body h4{font:600 14px Cinzel,serif;color:#f0d49a;margin:0 0 5px}
+.mw-room-body p{font-size:12px;color:#d2bea4;margin:0 0 9px}
+.mw-portrait-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.mw-portrait-card{border:1px solid #96734c;background:linear-gradient(160deg,#54343d,#21191f);border-radius:14px;padding:13px;text-align:center;color:#f3e5ce}
+.mw-portrait-face{width:80px;height:96px;margin:0 auto 8px;border:5px ridge #b58c52;border-radius:45% 45% 12px 12px;background:radial-gradient(circle at 50% 30%,#f0d7ae,#71505a 70%);display:grid;place-items:center;font-size:39px;box-shadow:0 6px 14px #0006}
+.mw-portrait-card b{display:block;font:600 11px Cinzel;color:#f1d49b}
+.mw-portrait-card button{margin-top:8px;padding:6px 10px;min-height:34px;font-size:12px}
+.mw-quest{border:1px solid #886544;background:linear-gradient(145deg,#34242a,#241a20);border-radius:14px;padding:14px;margin:9px 0}
+.mw-quest h4{color:#f0d59d;font:600 14px Cinzel;margin:0 0 5px}
+.mw-progress{height:9px;border-radius:99px;background:#4b3337;overflow:hidden;margin:8px 0}
+.mw-progress i{display:block;height:100%;background:linear-gradient(90deg,#9e643f,#f2d494);border-radius:99px}
+.mw-room-locked{filter:saturate(.45);opacity:.72}
+.mw-photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:15px}
+.mw-photo-frame{background:#ead8b7;color:#4b3527;padding:9px 9px 24px;box-shadow:0 8px 18px #0005;transform:rotate(var(--rot))}
+.mw-photo-frame img{width:100%;height:125px;object-fit:cover;display:block}
+.mw-photo-frame small{display:block;margin-top:7px;font-family:"Dancing Script",cursive;font-size:16px}
+.mw-panel-host{margin-top:18px}
+.mw-inline-panel{margin:14px 0;padding:18px;border:1px solid #a17a4f;border-radius:16px;background:linear-gradient(135deg,#f0e1c2,#d8c29b);color:#39281f}
+.mw-inline-panel h3,.mw-inline-panel h4{color:#612f37}
+.mw-inline-panel button{background:#713640;color:#fff0d9}
+.mw-inline-panel input,.mw-inline-panel textarea,.mw-inline-panel select{background:#fff8e9;color:#39281f;border-color:#b18c5c}
+.mw-muted{color:#d0b99d}
+.mw-owl-flight{position:fixed;z-index:100000;width:190px;height:150px;pointer-events:none;left:0;top:0;filter:drop-shadow(0 12px 12px #0009)}
+.mw-owl-flight svg{width:100%;height:100%;overflow:visible}
+.mw-owl-wing{transform-box:fill-box;transform-origin:50% 12%;animation:mwWing .23s ease-in-out infinite alternate}
+.mw-owl-wing.right{animation-delay:.1s}
+@keyframes mwWing{from{transform:rotate(-14deg) scaleY(.95)}to{transform:rotate(27deg) scaleY(1.08)}}
+.mw-owl-letter{position:fixed;z-index:99999;left:50%;top:44%;width:130px;height:82px;border:1px solid #9d7141;border-radius:5px;background:linear-gradient(135deg,#f4e6c8,#cba975);box-shadow:0 12px 30px #0008;color:#5c2931;display:grid;place-items:center;font:700 13px Cinzel,serif;pointer-events:none}
+.mw-owl-letter:after{content:"";position:absolute;width:20px;height:20px;border-radius:50%;background:#8b2638;box-shadow:inset 0 0 0 2px #d8b56e;top:31px;left:55px}
+.mw-hide{display:none!important}
+@media(max-width:800px){.mw-world-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mw-room-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mw-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){header{padding:18px 14px 8px}main{padding:8px 12px}.mw-hero,.mw-hero-content{min-height:410px}.mw-world-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.mw-world-card{padding:12px;min-height:144px}.mw-room-grid{grid-template-columns:1fr 1fr}.mw-portrait-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mw-cols{columns:1}.mw-stat strong{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.mw-flame,.mw-candle-float,.mw-stars,.mw-owl-wing{animation:none!important}.mw-world-card{transition:none}}
+</style>
+<script id="addys-magical-world-app">
+(()=>{
+'use strict';
+const MWKEY='addys_planner_magical_world_v2';
+const defaultsMW={points:0,xp:0,coins:0,rewarded:{},unlocked:{library:false,greenhouse:false,greatHall:false,tower:false,room:false},owned:{},items:[],garden:0,diary:{},moods:{},photos:[],letters:[],settings:{motion:true,sounds:false},openedRooms:[],seenPortraits:[]};
+let MW;
+try{MW=Object.assign({},defaultsMW,JSON.parse(localStorage.getItem(MWKEY)||'{}'));}catch(e){MW={...defaultsMW};}
+const mwSave=()=>{try{localStorage.setItem(MWKEY,JSON.stringify(MW));}catch(e){if(typeof toast==='function')toast('Memory storage is full. Try fewer or smaller photographs.')}};
+const mwEsc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mwToday=()=>typeof todayKey==='function'?todayKey():new Date().toISOString().slice(0,10);
+const mwDate=()=>new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const mwDoneTasks=()=>S.tasks.filter(x=>x.done).length;
+const mwDoneTopics=()=>S.subjects.flatMap(x=>x.topics||[]).filter(x=>x.done).length;
+const mwWater=()=>S.water[mwToday()]||0;
+const mwDoneHabits=()=>S.habits.filter(h=>h.days&&h.days[mwToday()]).length;
+const mwMilestones=()=>mwDoneTasks()+mwDoneTopics()+mwDoneHabits()+Math.min(mwWater(),S.goal||8);
+const mwAward=(key,pts=10,xp=10,coins=2)=>{
+ if(MW.rewarded[key])return;
+ MW.rewarded[key]=true;MW.points+=pts;MW.xp+=xp;MW.coins+=coins;mwSave();
+ if(typeof toast==='function')toast(`✨ +${pts} Gryffindor points · +${coins} Galleons`);
+};
+const mwMetric={tasks:()=>mwDoneTasks(),topics:()=>mwDoneTopics(),water:()=>Object.values(S.water||{}).filter(n=>n>=(S.goal||8)).length,habits:()=>(S.habits||[]).reduce((a,h)=>a+Object.values(h.days||{}).filter(Boolean).length,0),journal:()=>Object.values(S.notes||{}).filter(x=>x&&String(x).trim()).length,blocks:()=>Object.values(S.schedule||{}).flat().filter(b=>b.done).length,pomos:()=>S.pomos||0,expenses:()=>(S.expenses||[]).length,events:()=>(S.events||[]).filter(e=>e.id!=='ny').length,periods:()=>(S.periods||[]).length};
+const mwLabels={"tasks": "tasks completed", "topics": "study topics marked done", "water": "days you reach your water goal", "habits": "habit days ticked", "journal": "journal entries written", "blocks": "daily time blocks done", "pomos": "focus sessions finished", "expenses": "expenses logged in Gringotts", "events": "calendar events added", "periods": "period dates logged"};
+const mwProgress=r=>`${Math.min(mwMetric[r[4]](),r[5])}/${r[5]} ${mwLabels[r[4]]}`;
+const mwUnlock=()=>{
+ const n=mwMilestones();
+ mwRoomData.forEach(r=>{if(mwMetric[r[4]]()>=r[5])MW.unlocked[r[0]]=true});
+ if(mwDoneTasks()>=1&&!MW.items.includes('quill'))MW.items.push('quill');
+ if(mwDoneTopics()>=3&&!MW.items.includes('owl-feather'))MW.items.push('owl-feather');
+ if(MW.points>=50&&!MW.items.includes('frog-card'))MW.items.push('frog-card');
+ mwSave();
+};
+const mwRoomData=[
+  ["hogwarts-library","Hogwarts Library","Unlocked by your real planner progress.","\ud83d\udcda","tasks",1],
+  ["the-greenhouse","The Greenhouse","Unlocked by your real planner progress.","\ud83c\udf3f","topics",2],
+  ["the-great-hall","The Great Hall","Unlocked by your real planner progress.","\ud83d\udd6f\ufe0f","water",3],
+  ["astronomy-tower","Astronomy Tower","Unlocked by your real planner progress.","\ud83c\udf19","habits",1],
+  ["room-of-requirement","Room of Requirement","Unlocked by your real planner progress.","\u2728","journal",2],
+  ["owlery","Owlery","Unlocked by your real planner progress.","\ud83e\udd89","blocks",3],
+  ["hospital-wing","Hospital Wing","Unlocked by your real planner progress.","\ud83e\ude7a","pomos",1],
+  ["potions-dungeon","Potions Dungeon","Unlocked by your real planner progress.","\u2697\ufe0f","expenses",2],
+  ["charms-corridor","Charms Corridor","Unlocked by your real planner progress.","\ud83e\ude84","events",3],
+  ["transfiguration-classroom","Transfiguration Classroom","Unlocked by your real planner progress.","\ud83d\udd2e","periods",1],
+  ["herbology-gardens","Herbology Gardens","Unlocked by your real planner progress.","\ud83c\udf31","tasks",3],
+  ["quidditch-pitch","Quidditch Pitch","Unlocked by your real planner progress.","\ud83e\uddf9","topics",4],
+  ["hogsmeade-village","Hogsmeade Village","Unlocked by your real planner progress.","\ud83c\udf6c","water",5],
+  ["honeydukes-sweet-shop","Honeydukes Sweet Shop","Unlocked by your real planner progress.","\ud83c\udf6d","habits",3],
+  ["forbidden-forest-edge","Forbidden Forest Edge","Unlocked by your real planner progress.","\ud83c\udf32","journal",4],
+  ["lake-shore","Lake Shore","Unlocked by your real planner progress.","\ud83c\udfde\ufe0f","blocks",5],
+  ["moving-staircases","Moving Staircases","Unlocked by your real planner progress.","\ud83e\ude9c","pomos",3],
+  ["clock-tower-courtyard","Clock Tower Courtyard","Unlocked by your real planner progress.","\ud83d\udd70\ufe0f","expenses",4],
+  ["divination-tower","Divination Tower","Unlocked by your real planner progress.","\ud83d\udd2d","events",5],
+  ["care-of-magical-creatures-paddock","Care of Magical Creatures Paddock","Unlocked by your real planner progress.","\ud83d\udc3e","periods",3],
+  ["defence-against-the-dark-arts-room","Defence Against the Dark Arts Room","Unlocked by your real planner progress.","\ud83d\udee1\ufe0f","tasks",5],
+  ["map-room","Map Room","Unlocked by your real planner progress.","\ud83d\uddfa\ufe0f","topics",6],
+  ["trophy-room","Trophy Room","Unlocked by your real planner progress.","\ud83c\udfc6","water",7],
+  ["gryffindor-dormitory-corridor","Gryffindor Dormitory Corridor","Unlocked by your real planner progress.","\ud83c\udfe0","habits",5],
+  ["kitchens","Kitchens","Unlocked by your real planner progress.","\ud83c\udf73","journal",6],
+  ["room-of-hidden-things","Room of Hidden Things","Unlocked by your real planner progress.","\ud83d\udeaa","blocks",7],
+  ["hagrid-s-hut","Hagrid's Hut","Unlocked by your real planner progress.","\ud83c\udf33","pomos",5],
+  ["whomping-willow-path","Whomping Willow Path","Unlocked by your real planner progress.","\ud83c\udf2c\ufe0f","expenses",6],
+  ["shrieking-shack","Shrieking Shack","Unlocked by your real planner progress.","\ud83c\udfda\ufe0f","events",7],
+  ["gringotts-vault-antechamber","Gringotts Vault Antechamber","Unlocked by your real planner progress.","\ud83c\udfe6","periods",5],
+  ["ministry-atrium","Ministry Atrium","Unlocked by your real planner progress.","\ud83c\udfdb\ufe0f","tasks",7],
+  ["platform-nine-and-three-quarters","Platform Nine and Three Quarters","Unlocked by your real planner progress.","\ud83d\ude89","topics",8],
+  ["hogwarts-express-compartment","Hogwarts Express Compartment","Unlocked by your real planner progress.","\ud83d\ude82","water",9],
+  ["mirror-of-erised-chamber","Mirror of Erised Chamber","Unlocked by your real planner progress.","\ud83e\ude9e","habits",7],
+  ["restricted-section","Restricted Section","Unlocked by your real planner progress.","\ud83d\udcdc","journal",8],
+  ["old-potions-cupboard","Old Potions Cupboard","Unlocked by your real planner progress.","\ud83e\uddea","blocks",9],
+  ["greenhouse-two","Greenhouse Two","Unlocked by your real planner progress.","\ud83c\udf3c","pomos",7],
+  ["lake-pier","Lake Pier","Unlocked by your real planner progress.","\ud83c\udfca","expenses",8],
+  ["quidditch-locker-room","Quidditch Locker Room","Unlocked by your real planner progress.","\ud83c\udfc5","events",9],
+  ["dueling-club-hall","Dueling Club Hall","Unlocked by your real planner progress.","\ud83d\udcec","periods",7],
+  ["owl-post-hall","Owl Post Hall","Unlocked by your real planner progress.","\ud83c\udf0a","tasks",9],
+  ["pensieve-chamber","Pensieve Chamber","Unlocked by your real planner progress.","\ud83c\udfa9","topics",10],
+  ["sorting-hall","Sorting Hall","Unlocked by your real planner progress.","\ud83d\uddbc\ufe0f","water",11],
+  ["hall-of-portraits","Hall of Portraits","Unlocked by your real planner progress.","\ud83c\udf05","habits",9],
+  ["garden-bench","Garden Bench","Unlocked by your real planner progress.","\ud83c\udf0c","journal",10],
+  ["starlit-balcony","Starlit Balcony","Unlocked by your real planner progress.","\ud83e\udded","blocks",11],
+  ["enchanted-ceiling-gallery","Enchanted Ceiling Gallery","Unlocked by your real planner progress.","\ud83e\ude94","pomos",9],
+  ["secret-passage-under-the-statue","Secret Passage Under the Statue","Unlocked by your real planner progress.","\ud83c\udfb4","expenses",10],
+  ["chocolate-frog-card-room","Chocolate Frog Card Room","Unlocked by your real planner progress.","\ud83d\udd25","events",11],
+  ["greenhouse-three","Greenhouse Three","Unlocked by your real planner progress.","\ud83d\udcda","periods",9],
+  ["ghost-gallery","Ghost Gallery","Unlocked by your real planner progress.","\ud83c\udf3f","tasks",11]
+];
+const mwRoomMarkup=()=>`<div class="mw-room-grid">${mwRoomData.map(([id,name,desc,icon,metric,req])=>{const ok=MW.unlocked[id];return `<article class="mw-room-card ${ok?'':'mw-room-locked'}"><div class="mw-room-art">${icon}</div><div class="mw-room-body"><h4>${name} ${ok?'':'🔒'}</h4><p>${ok?desc:`To unlock: ${req} ${mwLabels[metric]}. Progress ${mwProgress([id,name,desc,icon,metric,req])}.`}</p>${ok?`<button data-mw-action="room" data-room="${id}">Enter room</button>`:`<span class="pill">${req} milestones</span>`}</div></article>`}).join('')}</div>`;
+const mwProphet=()=>{
+ const events=S.events.filter(e=>e.date>=mwToday()).sort((a,b)=>a.date.localeCompare(b.date)).slice(0,4);
+ const tasks=S.tasks.filter(x=>!x.done).slice(0,5);
+ const subjects=S.subjects.filter(s=>(s.topics||[]).length).map(s=>`${s.name}: ${s.topics.filter(t=>t.done).length}/${s.topics.length} topics`);
+ const headline=['A mysterious glow has been spotted near the Astronomy Tower.','The library reports a remarkable rise in completed reading lists.','A flock of snowy owls circled the castle at dusk.','The kitchens recommend a celebratory feast after a productive week.'][new Date().getDate()%4];
+ return `<div class="mw-paper"><div style="text-align:center;border-bottom:3px double #805b3c;padding-bottom:10px"><div style="font:700 10px Cinzel;letter-spacing:.22em">THE WIZARDING WORLD · SPECIAL EDITION</div><h3 style="font-size:clamp(27px,5vw,42px);margin:4px 0">THE DAILY PROPHET</h3><div style="font:italic 13px Georgia">${mwDate()} · Your personal edition</div></div><div class="mw-cols"><article><h4>THE DAY AHEAD</h4>${events.length?events.map(e=>`<p><b>${mwEsc(e.name)}</b><br>${mwEsc(e.date)} · ${mwEsc(e.type||'Event')}</p>`).join(''):'<p>No upcoming events in your calendar. A rare quiet spell at the castle.</p>'}</article><article><h4>THE TASK DESK</h4>${tasks.length?tasks.map(t=>`<p>☐ ${mwEsc(t.text)}</p>`).join(''):'<p>All your tasks are complete. Excellent work!</p>'}</article><article><h4>ACADEMIC DISPATCH</h4>${subjects.length?subjects.map(s=>`<p>${mwEsc(s)}</p>`).join(''):'<p>Your study subjects are waiting for their first notes.</p>'}</article><article><h4>CASTLE CORRESPONDENT</h4><p>${headline}</p><p>Today's reminder: small, steady progress is still magic.</p></article></div></div>`;
+};
+const mwHome=()=>{
+ mwUnlock();
+ const now=new Date(),hour=now.getHours(),night=hour>=19||hour<6;
+ const greeting=hour<12?'Good morning, Gryffindor':hour<17?'Good afternoon, Gryffindor':hour<21?'Good evening, Gryffindor':'The castle is quiet tonight';
+ const season=now.getMonth()===11||now.getMonth()<=1?'Winter at Hogwarts':now.getMonth()<=3?'Spring at Hogwarts':now.getMonth()<=7?'Summer at Hogwarts':'Autumn at Hogwarts';
+ const exams=S.events.filter(e=>e.type==='exam'&&e.date>=mwToday()).sort((a,b)=>a.date.localeCompare(b.date));
+ const tasks=S.tasks.filter(x=>!x.done).slice(0,3);
+ const topics=S.subjects.flatMap(x=>x.topics||[]),doneTopics=topics.filter(x=>x.done).length;
+ const ref=S.sel||mwToday(),blocks=S.schedule[ref]||[];
+ const pct=topics.length?Math.round(doneTopics/topics.length*100):0;
+ const svg=`<svg class="mw-hero-art" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+ <defs><linearGradient id="mwSky" x2="0" y2="1"><stop stop-color="${night?'#101a32':'#bb8c72'}"/><stop offset="1" stop-color="${night?'#483044':'#49303b'}"/></linearGradient><linearGradient id="mwFireGrad" x2="0" y2="1"><stop stop-color="#fff0a7"/><stop offset=".42" stop-color="#f6a13e"/><stop offset="1" stop-color="#b83b25"/></linearGradient><linearGradient id="mwRoom" x2="0" y2="1"><stop stop-color="#54323a"/><stop offset="1" stop-color="#1b1118"/></linearGradient></defs>
+ <rect width="1200" height="520" fill="url(#mwSky)"/>
+ ${night?'<g fill="#fff2c8" class="mw-stars"><circle cx="140" cy="70" r="2"/><circle cx="300" cy="45" r="1.5"/><circle cx="910" cy="55" r="2"/><circle cx="1080" cy="110" r="1.6"/><circle cx="720" cy="38" r="1.2"/><circle cx="520" cy="90" r="1.3"/></g>':'<circle cx="970" cy="95" r="52" fill="#f5d9a4" opacity=".55"/>'}
+ <path d="M0 350L95 245 160 318 255 195 340 326 430 222 520 342 610 225 700 330 795 190 890 323 1000 210 1110 325 1200 230V520H0Z" fill="#25212b" opacity=".65"/>
+ <g fill="#18131b" stroke="#80604a" stroke-width="5"><path d="M500 335V174L550 124 600 174V335Z"/><path d="M630 335V120L705 42 780 120V335Z"/><path d="M800 335V180L855 126 910 180V335Z"/><path d="M930 335V215L980 166 1030 215V335Z"/></g>
+ <g fill="#e7b96e" opacity=".9"><path d="M575 205h18v45h-18zM684 145h22v56h-22zM748 145h22v56h-22zM840 210h20v48h-20zM968 244h20v45h-20z"/></g>
+ <rect x="0" y="330" width="1200" height="190" fill="url(#mwRoom)"/>
+ <path d="M0 355Q300 315 600 355T1200 355" fill="none" stroke="#a77a4e" stroke-width="8" opacity=".6"/>
+ <g transform="translate(90 165)"><path d="M0 160V55Q0 0 65 0T130 55V160Z" fill="#1b1118" stroke="#9b754d" stroke-width="12"/><path d="M17 158V60Q17 18 65 18T113 60V158Z" fill="#f2bf83" opacity=".15"/><path d="M23 152Q65 110 106 152Z" fill="#7b352c"/><path class="mw-flame" d="M36 152Q20 110 51 82Q47 118 68 101Q80 72 91 110Q113 140 88 152Z" fill="url(#mwFireGrad)"/><path d="M5 162H125" stroke="#d0a46a" stroke-width="10"/></g>
+ <g transform="translate(330 385)" fill="#21151a" stroke="#a17a50" stroke-width="6"><path d="M0 90V25Q0 0 25 0H185Q210 0 210 25V90Z"/><path d="M20 0V-24H190V0"/><path d="M35 90V130M175 90V130"/></g>
+ <g transform="translate(730 382)" fill="#28171b" stroke="#b28a55" stroke-width="6"><path d="M0 80V20Q0 0 20 0H220Q240 0 240 20V80Z"/><path d="M25 80V115M215 80V115"/><path d="M15 20H225"/></g>
+ <g class="mw-candle-float" fill="#e7c98e"><path d="M270 100h12v48h-12zM265 91q11-25 22 0" /><path d="M425 60h10v42h-10zM420 52q10-22 20 0"/><path d="M1080 100h12v48h-12zM1075 91q11-25 22 0"/></g>
+ <g fill="#f7d88e" opacity=".75"><circle cx="275" cy="87" r="9"/><circle cx="430" cy="48" r="8"/><circle cx="1086" cy="87" r="9"/></g>
+ <text x="600" y="490" fill="#e8c994" font-family="Cinzel" font-size="16" text-anchor="middle" letter-spacing="5">GRYFFINDOR COMMON ROOM</text>
+ </svg>`;
+ const main=document.getElementById('v-home');
+ main.innerHTML=`<div class="mw-page">
+ <section class="mw-hero">${svg}<div class="mw-hero-content"><div><div class="mw-eyebrow">Hogwarts School of Witchcraft & Wizardry · House of Gryffindor</div><h2>${greeting}</h2><p>${mwDate()} · ${season}. The fire is warm, the castle is awake, and your next chapter is waiting.</p></div><div class="mw-hero-foot"><div><div class="mw-clock" id="mw-live-clock">${now.toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'})}</div><div class="mw-eyebrow">Local castle time</div></div><div class="mw-eyebrow">✦ Fortune favours the bold ✦</div></div></div></section>
+ <div class="mw-hint"><p><b>House points:</b> +10 for each task, study topic, habit tick or time block you complete (first time only). +15 on each day you reach your water goal.</p><p><b>Galleons:</b> +2 for each task, study topic, habit tick or time block. +3 on each water-goal day. Spend them in the Gringotts Reward Shop.</p><p><b>Tasks completed:</b> tick a task on the Tasks page.</p><p><b>Study progress:</b> mark a topic done on the Study page.</p></div>
+ <div class="mw-stats"><div class="mw-stat"><strong>${MW.points}</strong><span>House points</span></div><div class="mw-stat"><strong>${MW.coins}</strong><span>Galleons</span></div><div class="mw-stat"><strong>${S.tasks.filter(x=>x.done).length}</strong><span>Tasks completed</span></div><div class="mw-stat"><strong>${pct}%</strong><span>Study progress</span></div></div>
+ <div class="mw-section-head"><h3>On your desk today</h3><small>${tasks.length} open quests · ${blocks.filter(b=>!b.done).length} timetable blocks remaining</small></div>
+ <div class="mw-world-grid">
+ <button class="mw-world-card" data-mw-action="panel" data-panel="prophet"><span class="mw-world-icon">📰</span><b>The Daily Prophet</b><span>Today's real events, tasks and academic dispatches.</span></button>
+ <button class="mw-world-card" data-mw-action="panel" data-panel="quests"><span class="mw-world-icon">📜</span><b>Quest Journal</b><span>Turn real tasks into house points and achievements.</span></button>
+ <button class="mw-world-card" data-mw-action="panel" data-panel="rooms"><span class="mw-world-icon">🏰</span><b>Explore Hogwarts</b><span>Unlock the library, greenhouse and secret rooms.</span></button>
+ <button class="mw-world-card" data-mw-action="panel" data-panel="owl"><span class="mw-world-icon">🦉</span><b>Owl Post</b><span>Keep your personal letters and little surprises.</span></button>
+ <button class="mw-world-card" data-mw-action="panel" data-panel="portraits"><span class="mw-world-icon">🖼️</span><b>Portrait Gallery</b><span>Tap the portraits to discover their messages.</span></button>
+ <button class="mw-world-card" data-mw-action="panel" data-panel="garden"><span class="mw-world-icon">🌿</span><b>Enchanted Garden</b><span>Your real habits help your magical garden grow.</span></button>
+ <button class="mw-world-card" data-mw-action="panel" data-panel="shop"><span class="mw-world-icon">🪙</span><b>Gringotts Reward Shop</b><span>Spend earned Galleons on decorative rewards.</span></button>
+ <button class="mw-world-card" data-mw-action="panel" data-panel="collection"><span class="mw-world-icon">🗝️</span><b>Collection Cabinet</b><span>Discover magical keepsakes as you progress.</span></button>
+ <button class="mw-world-card" data-mw-action="panel" data-panel="memories"><span class="mw-world-icon">📷</span><b>Memory Wall</b><span>Display your own photographs in vintage frames.</span></button>
+ </div>
+ <div class="mw-panel-host" id="mw-home-panel"></div>
+ <div class="mw-section-head"><h3>Upcoming from your real planner</h3><small>Connected to your existing calendar and tasks</small></div>
+ <div class="mw-world-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+ <div class="mw-quest"><h4>Next examination</h4><p>${exams[0]?`${mwEsc(exams[0].name)} · ${mwEsc(exams[0].date)}`:'No upcoming exam entered.'}</p></div>
+ <div class="mw-quest"><h4>Next three tasks</h4>${tasks.length?tasks.map(t=>`<p>◦ ${mwEsc(t.text)}</p>`).join(''):'<p>Nothing pending. Enjoy the common room.</p>'}</div>
+ <div class="mw-quest"><h4>Water potion</h4><p>${mwWater()} / ${S.goal} glasses today</p><div class="mw-progress"><i style="width:${Math.min(100,mwWater()/Math.max(1,S.goal)*100)}%"></i></div></div>
+ </div>
+ </div>`;
+};
+const mwPanel=(name)=>{
+ if(name==='prophet')return mwProphet();
+ if(name==='rooms')return `<div class="mw-inline-panel"><h3>Explore the castle</h3><p>Secret rooms unlock as you complete actual tasks, study topics and habits. Current milestones: ${mwMilestones()}.</p>${mwRoomMarkup()}</div>`;
+ if(name==='quests'){
+ const open=S.tasks.filter(t=>!t.done),done=S.tasks.filter(t=>t.done);
+ return `<div class="mw-inline-panel"><h3>Gryffindor Quest Journal</h3><p>Real completed tasks earn points once. Your existing Tasks tab remains the place to add, edit and complete tasks.</p><div class="mw-stats"><div class="mw-stat"><strong>${MW.points}</strong><span>House points</span></div><div class="mw-stat"><strong>${MW.xp}</strong><span>Experience</span></div><div class="mw-stat"><strong>${MW.coins}</strong><span>Galleons</span></div><div class="mw-stat"><strong>${done.length}</strong><span>Completed quests</span></div></div><h4>Main quests</h4>${open.map(t=>`<div class="mw-quest"><h4>◯ ${mwEsc(t.text)}</h4><span class="pill">Open · complete it in Tasks</span></div>`).join('')||'<p>All main quests completed. Well done.</p>'}<h4>Completed quest record</h4>${done.slice(0,12).map(t=>`<div class="mw-quest"><h4>✓ ${mwEsc(t.text)}</h4><span class="pill">Completed</span></div>`).join('')||'<p>Your completed quests will appear here.</p>'}<h4>Challenges</h4><p>Daily: complete one task (${Math.min(1,done.length)}/1). Weekly: complete three tasks (${Math.min(3,done.length)}/3). Study: complete three topics (${Math.min(3,mwDoneTopics())}/3).</p><div class="mw-progress"><i style="width:${Math.min(100,done.length/3*100)}%"></i></div></div>`;
+ }
+ if(name==='portraits'){
+ const people=[['🧙','The Headmaster','A little progress every day becomes a remarkable journey.'],['🧹','The Quidditch Captain','Courage is showing up even when the task feels difficult.'],['🦉','The Owl Keeper','A kind note can arrive exactly when it is needed.'],['🧪','The Potions Professor','Patience and practice turn small efforts into mastery.']];
+ return `<div class="mw-inline-panel"><h3>Portrait Gallery</h3><p>These castle portraits have a message for you. Tap to wake them.</p><div class="mw-portrait-grid">${people.map((p,i)=>`<div class="mw-portrait-card"><div class="mw-portrait-face">${p[0]}</div><b>${p[1]}</b><button data-mw-action="portrait" data-index="${i}">Wake portrait</button></div>`).join('')}</div><p id="mw-portrait-line" style="font-style:italic;margin-top:14px"></p></div>`;
+ }
+ if(name==='owl')return `<div class="mw-inline-panel"><h3>Owl Post</h3><p>Your own little correspondence nook. This is separate from the Gringotts money-delivery animation.</p><button data-mw-action="new-owl-letter">Receive a letter</button><div id="mw-letter-list">${(MW.letters||[]).map(l=>`<div class="mw-quest"><h4>${mwEsc(l.title)}</h4><p>${mwEsc(l.body)}</p><small>${mwEsc(l.date)}</small></div>`).join('')}</div></div>`;
+ if(name==='garden'){
+ const growth=Math.min(100,Math.round((mwWater()/Math.max(1,S.goal)*50)+(mwDoneHabits()*15)+(mwDoneTopics()>0?10:0)));
+ MW.garden=Math.max(MW.garden||0,growth);mwSave();
+ return `<div class="mw-inline-panel"><h3>Enchanted Garden</h3><p>Your actual water and habit tracking help this garden flourish. Growth: ${MW.garden}%.</p><div style="height:190px;border-radius:15px;display:flex;align-items:end;justify-content:space-around;padding:18px;background:linear-gradient(#a8c1a0,#56744f 70%,#334a36);overflow:hidden"><span style="font-size:${28+growth/3}px">🌱</span><span style="font-size:${30+growth/2}px">${growth>70?'🌻':'🌿'}</span><span style="font-size:${28+growth/2}px">${growth>40?'🌷':'🌱'}</span><span style="font-size:${30+growth/2}px">${growth>=90?'🌼':'🍃'}</span></div><div class="mw-progress"><i style="width:${growth}%"></i></div><p>Water: ${mwWater()} glasses · Habits checked today: ${mwDoneHabits()} · Study topics done: ${mwDoneTopics()}</p></div>`;
+ }
+ if(name==='shop'){
+ const goods=[['candle','Floating Candle Decoration',12,'🕯️'],['crest','Gryffindor Banner',20,'🛡️'],['desk','Enchanted Desk Set',25,'🪶'],['night','Astronomy Wallpaper',30,'🌌'],['feast','Great Hall Feast',40,'🍽️']];
+ return `<div class="mw-inline-panel"><h3>Gringotts Reward Shop</h3><p>Available: <b>${MW.coins} Galleons</b>. Purchases are saved in this browser.</p><div class="mw-room-grid">${goods.map(g=>`<article class="mw-room-card"><div class="mw-room-art">${g[3]}</div><div class="mw-room-body"><h4>${g[1]}</h4><p>${g[2]} Galleons</p>${MW.owned[g[0]]?'<span class="pill">Owned</span>':`<button data-mw-action="buy" data-item="${g[0]}" data-cost="${g[2]}">Unlock</button>`}</div></article>`).join('')}</div></div>`;
+ }
+ if(name==='collection'){
+ const things=[['quill','Enchanted Quill','Complete your first real task.','🪶'],['owl','Owl Feather','Complete three study topics.','🪶'],['frog','Chocolate Frog Card','Earn 50 house points.','🐸'],['star','Astronomy Star','Unlock Astronomy Tower.','🌟']];
+ const has=id=>id==='quill'?MW.items.includes('quill'):id==='owl'?MW.items.includes('owl-feather'):id==='frog'?MW.items.includes('frog-card'):MW.unlocked.tower;
+ return `<div class="mw-inline-panel"><h3>Collection Cabinet</h3><div class="mw-room-grid">${things.map(x=>`<article class="mw-room-card"><div class="mw-room-art">${has(x[0])?x[3]:'🔒'}</div><div class="mw-room-body"><h4>${x[1]}</h4><p>${x[2]}</p><span class="pill">${has(x[0])?'Collected':'Undiscovered'}</span></div></article>`).join('')}</div></div>`;
+ }
+ if(name==='memories')return `<div class="mw-inline-panel"><h3>Memory Wall</h3><p>Upload real photographs. They are resized and stored locally in this browser.</p><label>Add photographs <input id="mw-photo-input" type="file" accept="image/*" multiple></label><div id="mw-photo-wall" class="mw-photo-grid" style="margin-top:15px"></div><h4>Diary entry for ${mwDate()}</h4><select id="mw-mood"><option value="">Choose your mood</option>${['Happy','Calm','Focused','Tired','Anxious','Excited','Overwhelmed','Grateful'].map(x=>`<option ${MW.moods[mwToday()]===x?'selected':''}>${x}</option>`).join('')}</select><textarea id="mw-diary" rows="4" placeholder="Write a memory from today...">${mwEsc(MW.diary[mwToday()]||'')}</textarea><button data-mw-action="save-diary">Save diary entry</button><p id="mw-diary-status"></p></div>`;
+ return '';
+};
+const mwOpenPanel=name=>{
+ const host=document.getElementById('mw-home-panel');if(!host)return;
+ host.innerHTML=mwPanel(name);host.scrollIntoView({behavior:'smooth',block:'nearest'});
+ if(name==='memories')mwLoadPhotos();
+};
+const mwLoadPhotos=()=>{
+ const host=document.getElementById('mw-photo-wall');if(!host)return;
+ host.innerHTML=(MW.photos||[]).map((p,i)=>`<div class="mw-photo-frame" style="--rot:${i%2?'-2deg':'2deg'}"><img src="${p.data}" alt="${mwEsc(p.caption)}"><small>${mwEsc(p.caption)} <button data-mw-action="delete-photo" data-index="${i}" style="min-height:25px;padding:1px 7px">×</button></small></div>`).join('')||'<p>No memories yet. Add your first photograph.</p>';
+};
+const mwPhotoFiles=files=>{
+ const list=Array.from(files||[]).filter(f=>f.type.startsWith('image/')).slice(0,8);let finished=0;
+ list.forEach(file=>{const reader=new FileReader();reader.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement('canvas'),scale=Math.min(1,900/Math.max(im.width,im.height));c.width=Math.round(im.width*scale);c.height=Math.round(im.height*scale);c.getContext('2d').drawImage(im,0,0,c.width,c.height);MW.photos.push({data:c.toDataURL('image/jpeg',.76),caption:file.name.replace(/\.[^.]+$/,''),date:mwToday()});finished++;if(finished===list.length){mwSave();mwLoadPhotos();}};im.src=reader.result;};reader.readAsDataURL(file);});
+};
+const mwRefresh=()=>{
+ mwUnlock();
+ if(view==='home')mwHome();
+ else if(view==='daily'){document.getElementById('mw-daily-journal')?.remove();mwDailyInline();}
+ else {['mw-tasks-addon','mw-study-addon','mw-tt-addon','mw-water-addon','mw-period-addon','mw-finance-addon','mw-timer-addon','mw-settings-addon'].forEach(id=>document.getElementById(id)?.remove());mwInlineForView();}
+};
+const mwDailyInline=()=>{
+ const active=document.getElementById('v-daily');if(!active||active.querySelector('#mw-daily-journal'))return;
+ const box=document.createElement('div');box.id='mw-daily-journal';box.className='mw-inline-panel';box.innerHTML=`<h3>Personal Diary & Daily Prophecy</h3><p>${mwDate()}</p><p><i>“You do not need a perfect day to make meaningful progress.”</i></p><label>Mood <select id="mw-mood"><option value="">Choose mood</option>${['Happy','Calm','Focused','Tired','Anxious','Excited','Overwhelmed','Grateful'].map(x=>`<option ${MW.moods[mwToday()]===x?'selected':''}>${x}</option>`).join('')}</select></label><textarea id="mw-diary" rows="4" placeholder="Write your thoughts...">${mwEsc(MW.diary[mwToday()]||'')}</textarea><button data-mw-action="save-diary">Save entry</button><p id="mw-diary-status"></p>`;active.appendChild(box);
+};
+const mwInlineForView=()=>{
+ const active=document.getElementById('v-'+view);if(!active)return;
+ const map={
+  tasks:['mw-tasks-addon','Quest Board','Your existing tasks become quests. Completing them awards house points once.'],
+  study:['mw-study-addon','Hogwarts Academy','Your existing subjects and topic completion power academic milestones.'],
+  timetable:['mw-tt-addon','Hogwarts Timetable','Your actual timetable remains unchanged; this is its enchanted academic presentation.'],
+  water:['mw-water-addon','Potion Laboratory','Your existing water intake fills your potion progress.'],
+  period:['mw-period-addon','Private Moon Journal','Your existing private tracker remains unchanged.'],
+  finance:['mw-finance-addon','Gringotts Vault','Your actual Savings Jar, Wallet, ledger and calculations remain unchanged. Hedwig delivers the existing split letter.'],
+  timer:['mw-timer-addon','Enchanted Hourglass','Your existing timer remains fully functional.'],
+  settings:['mw-settings-addon','Magical Environment Settings','Personalise the atmosphere and animation preferences.'],
+  calendar:['mw-calendar-addon','The Castle Almanac','Your existing calendar remains the source of truth. Seasonal decorations follow the real date.'],
+  sky:['mw-sky-addon','Lantern Run — The Journey','Your lantern journey becomes a magical path. Complete real tasks and study topics to illuminate more checkpoints.']
+ };
+ const cfg=map[view];if(!cfg||active.querySelector('#'+cfg[0]))return;
+ const box=document.createElement('div');box.id=cfg[0];box.className='mw-inline-panel';box.innerHTML=`<h3>${cfg[1]}</h3><p>${cfg[2]}</p>`;
+ if(view==='tasks')box.innerHTML+=`<div class="mw-stats"><div class="mw-stat"><strong>${MW.points}</strong><span>House points</span></div><div class="mw-stat"><strong>${MW.coins}</strong><span>Galleons</span></div><div class="mw-stat"><strong>${mwDoneTasks()}</strong><span>Completed quests</span></div><div class="mw-stat"><strong>${S.tasks.length}</strong><span>Total tasks</span></div></div><div class="mw-progress"><i style="width:${S.tasks.length?mwDoneTasks()/S.tasks.length*100:0}%"></i></div>`;
+ if(view==='study')box.innerHTML+=`<p>${mwDoneTopics()} topics completed across ${S.subjects.length} subjects.</p><div class="mw-progress"><i style="width:${S.subjects.reduce((a,s)=>a+(s.topics||[]).length,0)?mwDoneTopics()/S.subjects.reduce((a,s)=>a+(s.topics||[]).length,0)*100:0}%"></i></div><p>Study achievements unlock the library and collection items.</p>`;
+ if(view==='water')box.innerHTML+=`<div class="mw-progress"><i style="width:${Math.min(100,mwWater()/Math.max(1,S.goal)*100)}%"></i></div><p>${mwWater()} / ${S.goal} glasses today · ${mwWater()>=S.goal?'Daily potion complete!':'Keep filling your potion.'}</p>`;
+ if(view==='settings')box.innerHTML+=`<label><input type="checkbox" id="mw-motion-toggle" ${MW.settings.motion?'checked':''}> Decorative animations</label><br><label><input type="checkbox" id="mw-sound-toggle" ${MW.settings.sounds?'checked':''}> Ambient sound preference</label><p>All original planner settings remain available above.</p>`;
+ if(view==='calendar'){const m=new Date().getMonth(),season=m===11||m<=1?'Winter':m<=3?'Spring':m<=7?'Summer':'Autumn';box.innerHTML+=`<p><b>${season} at Hogwarts</b> · ${mwDate()}</p><p>Decorative seasonal markers are shown here; your original event dates and calendar controls remain unchanged.</p><span class="pill">❄ Winter</span> <span class="pill">🌸 Spring</span> <span class="pill">☀ Summer</span> <span class="pill">🍂 Autumn</span>`;}
+ if(view==='sky'){const checkpoints=Math.min(8,Math.floor(mwMilestones()/2));box.innerHTML+=`<p>Lantern checkpoints illuminated: ${checkpoints}/8</p><div class="mw-progress"><i style="width:${checkpoints/8*100}%"></i></div><div style="display:flex;justify-content:space-between;font-size:25px;margin:12px 0">🏮 ${Array.from({length:8},(_,i)=>`<span style="opacity:${i<checkpoints?1:.25}">✦</span>`).join('')} 🏰</div><p>Complete real tasks, study topics and habits to light the path.</p>`;}
+ active.appendChild(box);
+};
+const mwDailyDate=()=>{
+ const c=document.getElementById('mw-live-clock');if(c)c.textContent=new Date().toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'});
+};
+const mwWrapCompletion=(name,keyFn)=>{
+ const old=A[name];if(typeof old!=='function')return;
+ A[name]=function(t){
+  let key='',wasDone=false;
+  try{
+   key=keyFn(t);
+   if(name==='toggleTask')wasDone=!!S.tasks.find(x=>x.id===t.dataset.id)?.done;
+   else if(name==='toggleTopic')wasDone=!!S.subjects.find(s=>s.id===t.dataset.s)?.topics.find(x=>x.id===t.dataset.t)?.done;
+   else if(name==='toggleHab'){const h=S.habits.find(x=>x.id===t.dataset.id);wasDone=!!h?.days?.[t.dataset.d||S.sel];}
+   else if(name==='toggleBlock')wasDone=!!S.schedule[S.sel]?.find(x=>x.id===t.dataset.id)?.done;
+  }catch(e){}
+  const result=old.call(this,t);
+  try{
+   let isDone=false;
+   if(name==='toggleTask')isDone=!!S.tasks.find(x=>x.id===t.dataset.id)?.done;
+   else if(name==='toggleTopic')isDone=!!S.subjects.find(s=>s.id===t.dataset.s)?.topics.find(x=>x.id===t.dataset.t)?.done;
+   else if(name==='toggleHab'){const h=S.habits.find(x=>x.id===t.dataset.id);isDone=!!h?.days?.[t.dataset.d||S.sel];}
+   else if(name==='toggleBlock')isDone=!!S.schedule[S.sel]?.find(x=>x.id===t.dataset.id)?.done;
+   if(key&&!wasDone&&isDone)mwAward(key,10,10,2);
+   mwUnlock();setTimeout(()=>{const active=document.getElementById('v-'+view);['mw-tasks-addon','mw-study-addon','mw-daily-journal'].forEach(id=>document.getElementById(id)?.remove());if(view==='home')mwHome();else if(view==='daily')mwDailyInline();else mwInlineForView();},80);
+  }catch(e){}
+  return result;
+ };
+};
+mwWrapCompletion('toggleTask',t=>'task:'+t.dataset.id);
+mwWrapCompletion('toggleTopic',t=>'topic:'+t.dataset.s+':'+t.dataset.t);
+mwWrapCompletion('toggleHab',t=>'habit:'+t.dataset.id+':'+(t.dataset.d||S.sel));
+mwWrapCompletion('toggleBlock',t=>'block:'+t.dataset.id+':'+S.sel);
+const oldWater=A.waterAdd;
+if(oldWater)A.waterAdd=function(t){const before=mwWater();const r=oldWater.call(this,t);if(before<(S.goal||8)&&mwWater()>=(S.goal||8))mwAward('water:'+mwToday(),15,15,3);mwUnlock();setTimeout(mwRefresh,40);return r;};
+const oldRenderHome=renderHome;
+renderHome=function(){mwHome();};
+const oldRenderView=renderView;
+renderView=function(){oldRenderView();mwUnlock();if(view==='daily')mwDailyInline();else if(view!=='home')mwInlineForView();};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-mw-action]');if(!b)return;
+ const act=b.dataset.mwAction;
+ if(act==='panel'){mwOpenPanel(b.dataset.panel);return;}
+ if(act==='room'){
+  const room=mwRoomData.find(r=>r[0]===b.dataset.room);if(!room||!MW.unlocked[room[0]])return;
+  MW.openedRooms.push(room[0]);mwSave();
+  const host=document.getElementById('mw-home-panel');if(host)host.innerHTML=`<div class="mw-inline-panel" style="background:linear-gradient(145deg,#2d2430,#583a40);color:#f4e4c8;border-color:#bd985f"><div class="mw-eyebrow">Secret room discovered</div><h3 style="color:#f2d59b">${room[1]}</h3><div class="mw-room-art" style="height:170px;border-radius:14px">${room[3]}</div><p style="color:#ead7b8">${room[2]}</p><button data-mw-action="panel" data-panel="rooms">Back to castle map</button></div>`;return;
+ }
+ if(act==='portrait'){const lines=['A little progress every day becomes a remarkable journey.','Courage is showing up even when the task feels difficult.','A kind note can arrive exactly when it is needed.','Patience and practice turn small efforts into mastery.'];const line=document.getElementById('mw-portrait-line');if(line)line.textContent=lines[+b.dataset.index]||lines[0];MW.seenPortraits.push(+b.dataset.index);mwSave();return;}
+ if(act==='buy'){const id=b.dataset.item,cost=+b.dataset.cost;if(MW.owned[id])return toast('Already unlocked');if(MW.coins<cost)return toast('Not enough Galleons yet');MW.coins-=cost;MW.owned[id]=true;mwSave();mwOpenPanel('shop');toast('Reward unlocked!');return;}
+ if(act==='new-owl-letter'){const bodies=['May your courage be greater than your worries today.','A quiet hour of study can open a hundred doors.','Make room for small joys between big plans.'];MW.letters.unshift({title:'A note from the Owlery',body:bodies[new Date().getDate()%bodies.length],date:mwDate()});mwSave();mwOpenPanel('owl');return;}
+ if(act==='save-diary'){const d=document.getElementById('mw-diary');if(d){MW.diary[mwToday()]=d.value;MW.moods[mwToday()]=document.getElementById('mw-mood')?.value||'';mwSave();const status=document.getElementById('mw-diary-status');if(status)status.textContent='Your entry is saved in this browser.';}return;}
+ if(act==='delete-photo'){MW.photos.splice(+b.dataset.index,1);mwSave();mwLoadPhotos();return;}
+});
+document.addEventListener('change',e=>{
+ if(e.target.id==='mw-photo-input')mwPhotoFiles(e.target.files);
+ if(e.target.id==='mw-motion-toggle'){MW.settings.motion=e.target.checked;mwSave();document.body.classList.toggle('mw-no-motion',!MW.settings.motion);}
+ if(e.target.id==='mw-sound-toggle'){MW.settings.sounds=e.target.checked;mwSave();toast('Sound preference saved. Ambient sound can be added when an audio asset is selected.');}
+});
+const mwMotionStyle=document.createElement('style');mwMotionStyle.textContent='.mw-no-motion *{animation:none!important;transition:none!important}';document.head.appendChild(mwMotionStyle);
+if(!MW.settings.motion)document.body.classList.add('mw-no-motion');
+setInterval(mwDailyDate,15000);
+mwUnlock();
+/* Hedwig replaces only the existing Finance letter arrival; the original split, jar, wallet, deliver and pour calculations remain untouched. */
+newLetter=async function(to,x,y){
+ const owl=document.createElement('div');owl.className='mw-owl-flight';
+ owl.innerHTML=`<svg viewBox="0 0 240 180" role="img" aria-label="Hedwig carrying the Finance letter"><defs><linearGradient id="mwOwlFeather" x2="0" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#b6c0ca"/></linearGradient><linearGradient id="mwOwlWing" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#a4afbb"/></linearGradient></defs><g class="mw-owl-wing"><path d="M103 75Q48 3 4 25Q24 82 95 116Z" fill="url(#mwOwlWing)" stroke="#7e8995" stroke-width="2"/><path d="M88 75L24 32M78 88L17 55M68 98L13 77" stroke="#8995a1" stroke-width="3" fill="none"/></g><g class="mw-owl-wing right"><path d="M137 75Q192 3 236 25Q216 82 145 116Z" fill="url(#mwOwlWing)" stroke="#7e8995" stroke-width="2"/><path d="M152 75L216 32M162 88L223 55M172 98L227 77" stroke="#8995a1" stroke-width="3" fill="none"/></g><ellipse cx="120" cy="105" rx="36" ry="48" fill="url(#mwOwlFeather)" stroke="#89939d" stroke-width="2"/><ellipse cx="120" cy="55" rx="31" ry="31" fill="#fffdf6" stroke="#89939d" stroke-width="2"/><path d="M96 35L99 11L111 32M130 32L143 11L145 37" fill="#e9edf0" stroke="#9ba5af" stroke-width="2"/><circle cx="108" cy="55" r="11" fill="#e4d2b3"/><circle cx="132" cy="55" r="11" fill="#e4d2b3"/><circle cx="108" cy="55" r="4.5" fill="#202027"/><circle cx="132" cy="55" r="4.5" fill="#202027"/><path d="M114 67L126 67L120 77Z" fill="#c58a3d"/><path d="M102 87Q120 98 138 87M100 104Q120 117 140 104M104 120Q120 131 136 120" stroke="#a5afb9" stroke-width="2" fill="none"/><path d="M109 145L103 159M131 145L137 159" stroke="#bc8a43" stroke-width="4"/><g id="mw-carried-letter"><rect x="92" y="127" width="56" height="38" rx="3" fill="#ead6ad" stroke="#855b35" stroke-width="2"/><path d="M93 129L120 148L147 129" fill="none" stroke="#b18a55" stroke-width="2"/><circle cx="120" cy="146" r="6" fill="#8a2637"/></g></svg>`;
+ document.body.appendChild(owl);
+ const startX=-240,endX=Math.max(120,Math.min(innerWidth*.54,innerWidth-140)),cy=Math.max(130,Math.min(innerHeight*.38,y||innerHeight*.32));
+ owl.animate([{transform:`translate(${startX}px,${cy}px) scale(.78)`},{transform:`translate(${endX}px,${cy-22}px) scale(1)`,offset:.76},{transform:`translate(${endX}px,${cy}px) scale(1)`}],{duration:1700,easing:'cubic-bezier(.2,.7,.25,1)',fill:'forwards'});
+ await new Promise(r=>setTimeout(r,1720));
+ const letter=document.createElement('div');letter.className='mw-owl-letter';letter.textContent='For your vault';document.body.appendChild(letter);
+ letter.animate([{transform:'translate(-50%,-50%) translateY(-65px) rotate(-9deg)',opacity:0},{transform:'translate(-50%,-50%) translateY(0) rotate(0)',opacity:1}],{duration:900,easing:'cubic-bezier(.2,.8,.25,1)',fill:'forwards'});
+ await new Promise(r=>setTimeout(r,950));
+ owl.querySelector('#mw-carried-letter')?.remove();owl.animate([{transform:`translate(${endX}px,${cy}px) scale(1)`},{transform:`translate(${innerWidth+270}px,${cy-145}px) scale(.55) rotate(15deg)`}],{duration:1250,easing:'cubic-bezier(.2,.7,.2,1)',fill:'forwards'});
+ await new Promise(r=>setTimeout(r,1280));owl.remove();
+ letter.animate([{opacity:1,transform:'translate(-50%,-50%) scale(1)'},{opacity:0,transform:'translate(-50%,-50%) scale(.75)'}],{duration:300,fill:'forwards'}).onfinish=()=>letter.remove();
+ /* Invisible carrier object preserves the existing deliver()/pour() interface and the original financial logic. */
+ const carrier=fly(ENVELOPE(to),x,y);carrier.style.pointerEvents='none';carrier.at={x,y};return carrier;
+};
+})();
+</script>
+
 </body>
 </html>
